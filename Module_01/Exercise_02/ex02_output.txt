@@ -1,0 +1,9 @@
+=== whoami ===
+yash
+=== id ===
+uid=1000(yash) gid=1000(yash) groups=1000(yash),4(adm),24(cdrom),27(sudo),30(dip),46(plugdev),100(users),111(lpadmin),114(lxd)
+=== who ===
+=== w ===
+ 12:12:57 up 31 min,  1 user,  load average: 0.14, 0.15, 0.14
+USER     TTY      FROM             LOGIN@   IDLE   JCPU   PCPU  WHAT
+yash     tty2     -                11:42   31:02   0.03s  0.03s /usr/libexec/gnome-session-init-worker ubuntu

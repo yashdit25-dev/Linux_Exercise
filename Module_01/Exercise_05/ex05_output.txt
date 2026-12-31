@@ -1,0 +1,41 @@
+=== find workspace ===
+workspace
+workspace/data
+workspace/docs
+workspace/docs/readme.txt
+workspace/logs
+workspace/logs/app.log
+workspace/scripts
+workspace/scripts/setup.sh
+=== la -laR workspace ===
+workspace:
+total 24
+drwxrwxr-x 6 yash yash 4096 Dec 31 12:27 .
+drwxrwxr-x 3 yash yash 4096 Dec 31 12:30 ..
+drwxrwxr-x 2 yash yash 4096 Dec 31 12:27 data
+drwxrwxr-x 2 yash yash 4096 Dec 31 12:28 docs
+drwxrwxr-x 2 yash yash 4096 Dec 31 12:28 logs
+drwxrwxr-x 2 yash yash 4096 Dec 31 12:28 scripts
+
+workspace/data:
+total 8
+drwxrwxr-x 2 yash yash 4096 Dec 31 12:27 .
+drwxrwxr-x 6 yash yash 4096 Dec 31 12:27 ..
+
+workspace/docs:
+total 8
+drwxrwxr-x 2 yash yash 4096 Dec 31 12:28 .
+drwxrwxr-x 6 yash yash 4096 Dec 31 12:27 ..
+-rw-rw-r-- 1 yash yash    0 Dec 31 12:28 readme.txt
+
+workspace/logs:
+total 8
+drwxrwxr-x 2 yash yash 4096 Dec 31 12:28 .
+drwxrwxr-x 6 yash yash 4096 Dec 31 12:27 ..
+-rw-rw-r-- 1 yash yash    0 Dec 31 12:28 app.log
+
+workspace/scripts:
+total 8
+drwxrwxr-x 2 yash yash 4096 Dec 31 12:28 .
+drwxrwxr-x 6 yash yash 4096 Dec 31 12:27 ..
+-rw-rw-r-- 1 yash yash    0 Dec 31 12:28 setup.sh

@@ -1,0 +1,10 @@
+=== start pwd ===
+/home/yash/Linux_Exercise/Module_01
+=== cd /tmp ===
+/tmp
+=== cd - ===
+/home/yash/Linux_Exercise/Module_01
+=== realpath .. ===
+/home/yash/Linux_Exercise
+=== realpath . ===
+/home/yash/Linux_Exercise/Module_01
